@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182b3b"/><stop offset="1" stop-color="#101722"/></linearGradient></defs>
+<rect width="720" height="480" fill="url(#bg)"/>
+<g fill="none" stroke="#a5e3cc" opacity=".13"><circle cx="360" cy="235" r="190"/><circle cx="360" cy="235" r="235"/><circle cx="360" cy="235" r="280"/></g>
+<g color="#a5e3cc"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="245" y="150" width="230" height="170" rx="15"/><path d="M245 184h230m-180 45-20 20 20 20m110-40 20 20-20 20m-45-50-20 60"/></g></g>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="360" y="390" fill="#fff" font-size="30" font-weight="700" letter-spacing="4">PORTFOLIO</text><text x="360" y="424" fill="#a5e3cc" font-size="17">Projects • Skills • Contact</text></g>
+</svg>

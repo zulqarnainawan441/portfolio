@@ -114,6 +114,158 @@
      5. Case Study Modal Data & Interactive Dialog
      -------------------------------------------------------------------------- */
   const caseStudies = {
+    "nearlink": {
+      "title": "NearLink",
+      "category": "Offline Social Networking App",
+      "badge": "Project",
+      "image": "assets/images/nearlink.png",
+      "imageAlt": "NearLink project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "An offline-first Android social app for nearby discovery, messaging and local communities. Designed Bluetooth and Wi-Fi Direct connection flows for profile sharing and photo transfers.",
+      "objective": "An offline-first Android social app for nearby discovery, messaging and local communities. Designed Bluetooth and Wi-Fi Direct connection flows for profile sharing and photo transfers.",
+      "features": [
+        "Discover nearby users",
+        "Exchange messages and profiles",
+        "Share photos over nearby connections",
+        "Explore local communities"
+      ],
+      "technologies": [
+        "Android",
+        "Bluetooth",
+        "Wi-Fi Direct",
+        "Offline-first"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
+    "sat-master": {
+      "title": "SAT Master",
+      "category": "SAT Preparation App",
+      "badge": "Project",
+      "image": "assets/images/sarmaster.png",
+      "imageAlt": "SAT Master project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "An Android study app with concept lessons, timed practice tests, step-by-step explanations and a mistake notebook. Progress tracking helps students focus on weak topics.",
+      "objective": "An Android study app with concept lessons, timed practice tests, step-by-step explanations and a mistake notebook. Progress tracking helps students focus on weak topics.",
+      "features": [
+        "Concept lessons",
+        "Timed practice tests",
+        "Step-by-step explanations",
+        "Mistake notebook and progress tracking"
+      ],
+      "technologies": [
+        "Android",
+        "Kotlin",
+        "Study Tools"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
+    "nutripath": {
+      "title": "NutriPath",
+      "category": "AI Meal Planning App",
+      "badge": "Project",
+      "image": "assets/images/nutripath (1).jpg",
+      "imageAlt": "NutriPath project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "An app that generates weekly meal plans based on budget, food preferences and goals. Recipes and organized shopping lists support affordable meal planning.",
+      "objective": "An app that generates weekly meal plans based on budget, food preferences and goals. Recipes and organized shopping lists support affordable meal planning.",
+      "features": [
+        "Weekly meal plans",
+        "Budget and food preferences",
+        "Goal-based planning",
+        "Recipes and shopping lists"
+      ],
+      "technologies": [
+        "AI Integration",
+        "Meal Planning",
+        "Mobile App"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
+    "smart-qr": {
+      "title": "Smart QR Scanner",
+      "category": "QR & Barcode Utility",
+      "badge": "Project",
+      "image": "assets/images/project-smart-qr.svg",
+      "imageAlt": "Smart QR Scanner project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "A QR and barcode utility with offline scanning, scan history, favorites and QR generation for links, text, Wi-Fi and contacts. Designed link previews and customizable QR codes.",
+      "objective": "A QR and barcode utility with offline scanning, scan history, favorites and QR generation for links, text, Wi-Fi and contacts. Designed link previews and customizable QR codes.",
+      "features": [
+        "Offline QR and barcode scanning",
+        "Scan history and favorites",
+        "QR generation for links, text, Wi-Fi and contacts",
+        "Link previews and customizable codes"
+      ],
+      "technologies": [
+        "Android",
+        "QR Codes",
+        "Barcode Scanning",
+        "Offline"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
+    "tailoring-management": {
+      "title": "Tailoring Management Mobile App",
+      "category": "Business Mobile App",
+      "badge": "Project",
+      "image": "assets/images/project-tailoring.svg",
+      "imageAlt": "Tailoring Management Mobile App project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "A mobile app for managing customers, measurements, orders and payments. Scheduling, delivery reminders and dashboard reports help track daily work and earnings.",
+      "objective": "A mobile app for managing customers, measurements, orders and payments. Scheduling, delivery reminders and dashboard reports help track daily work and earnings.",
+      "features": [
+        "Customer and measurement records",
+        "Order and payment management",
+        "Scheduling and delivery reminders",
+        "Daily work and earnings reports"
+      ],
+      "technologies": [
+        "Mobile App",
+        "Order Management",
+        "Reporting"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
+    "portfolio": {
+      "title": "Portfolio",
+      "category": "Personal Portfolio Website",
+      "badge": "Project",
+      "image": "assets/images/project-portfolio.svg",
+      "imageAlt": "Portfolio project illustration",
+      "demoUrl": "",
+      "githubUrl": "",
+      "disclaimer": "Project overview.",
+      "overview": "A personal portfolio website showcasing development projects and professional information.",
+      "objective": "A personal portfolio website showcasing development projects and professional information.",
+      "features": [
+        "Project showcase",
+        "Interactive case studies",
+        "Skills and professional information",
+        "Responsive navigation"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "responsive": "Designed for use across the relevant device screen sizes."
+    },
+
     mbacraftmart: {
       title: "MBAcraftmart – Shopify E-commerce Store",
       category: "Shopify Store · Client Project",
