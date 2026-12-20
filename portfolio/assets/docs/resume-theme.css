@@ -1,0 +1,101 @@
+/* Portfolio theme for the CV */
+@media screen {
+  :root {
+    color-scheme:dark;
+    --bg:#101214;
+    --panel:#191c1f;
+    --ink:#f2f0ee;
+    --muted:#b8bfc6;
+    --accent:#e6a09a;
+    --line:#383b40;
+  }
+  body {
+    background:var(--bg);
+    color:var(--ink);
+    padding:clamp(16px,4vw,48px) clamp(14px,4vw,32px);
+    font-size:15px;
+  }
+  .action-bar {
+    max-width:900px;
+    background:transparent;
+    border:0;
+    padding:0;
+    margin:0 auto 18px;
+    gap:10px;
+  }
+  .action-bar a, .action-bar button {
+    border-radius:8px;
+    min-height:42px;
+    padding:9px 15px;
+  }
+  .btn-back { background:#24272b; color:var(--ink); border:1px solid var(--line); }
+  .btn-back:hover { background:#352525; color:var(--ink); }
+  .btn-print { background:#f0e9e5; color:#271b19; border:1px solid #f0e9e5; }
+  .btn-print:hover { background:#e7c8c5; color:#271b19; border-color:#e7c8c5; }
+  .resume-wrapper {
+    max-width:900px;
+    padding:clamp(18px,4vw,42px);
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:18px;
+    box-shadow:0 15px 45px rgba(0,0,0,.18);
+  }
+  .resume-wrapper header {
+    position:relative;
+    overflow:hidden;
+    text-align:left;
+    padding:clamp(20px,4vw,36px);
+    margin-bottom:26px;
+    border:1px solid #67403c;
+    border-radius:14px;
+    background:radial-gradient(ellipse at 85% 15%,#68302e,transparent 65%),#251919;
+  }
+  .resume-wrapper header::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:url("../images/red-grid.svg") 0 0 / 56px 56px;
+    mask-image:linear-gradient(90deg,transparent,#000);
+    opacity:.45;
+  }
+  .resume-wrapper header > * { position:relative; }
+  h1 {
+    color:var(--ink);
+    font-size:clamp(23px,4vw,36px);
+    letter-spacing:-.035em;
+    text-transform:none;
+    line-height:1.16;
+    margin-bottom:8px;
+  }
+  .role-title { color:var(--accent); font-size:14px; letter-spacing:.08em; }
+  .contact-info, .links-bar { justify-content:flex-start; color:var(--muted); }
+  .contact-info a, .links-bar a, .project-header a { color:var(--ink); }
+  a:hover, .contact-info a:hover, .project-header a:hover { color:var(--accent); text-decoration:underline; }
+  section { margin:0 0 22px; }
+  section:last-child { margin-bottom:0; }
+  h2 {
+    color:var(--accent);
+    border-bottom:1px solid var(--line);
+    padding-bottom:8px;
+    margin-bottom:12px;
+    font-size:14px;
+    letter-spacing:.1em;
+  }
+  .summary-text, .desc-text, .skill-line span { color:#c9cdd1; }
+  .project-header, .edu-header, .exp-header, .skill-line strong { color:var(--ink); }
+  .sub-meta { color:var(--muted); }
+  .project-item, .edu-item, .exp-item { margin-bottom:14px; }
+  .skill-line { gap:12px; }
+  .resume-wrapper li { color:#c9cdd1; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+}
+@media screen and (max-width:640px) {
+  .action-bar { flex-wrap:wrap; }
+  .resume-wrapper { border-radius:12px; }
+  .contact-info, .links-bar { gap:6px; overflow-wrap:anywhere; }
+  .edu-header, .project-header, .exp-header { flex-wrap:wrap; gap:3px 10px; }
+}
+@media print {
+  .links-bar a, .role-title, h2 { color:#59302c !important; }
+}

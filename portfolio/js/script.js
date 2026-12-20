@@ -81,36 +81,6 @@
   }
 
   /* --------------------------------------------------------------------------
-     4. Scroll Reveal Animations (IntersectionObserver)
-     -------------------------------------------------------------------------- */
-  const revealTargets = document.querySelectorAll(
-    ".section__header, .project-card, .skill-category-card, .service-card, .about-block, .education-card, .contact__details, .contact__cta-panel"
-  );
-
-  revealTargets.forEach((el, index) => {
-    el.classList.add("reveal");
-    const delay = (index % 3) + 1;
-    el.classList.add(`reveal-delay-${delay}`);
-  });
-
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          obs.unobserve(entry.target);
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-    );
-
-    revealTargets.forEach((el) => observer.observe(el));
-  } else {
-    revealTargets.forEach((el) => el.classList.add("is-visible"));
-  }
-
-  /* --------------------------------------------------------------------------
      5. Case Study Modal Data & Interactive Dialog
      -------------------------------------------------------------------------- */
   const caseStudies = {
@@ -118,7 +88,7 @@
       "title": "NearLink",
       "category": "Offline Social Networking App",
       "badge": "Project",
-      "image": "assets/images/nearlink.png",
+      "image": "assets/images/optimized/nearlink.jpg",
       "imageAlt": "NearLink project illustration",
       "demoUrl": "",
       "githubUrl": "",
@@ -144,7 +114,7 @@
       "title": "SAT Master",
       "category": "SAT Preparation App",
       "badge": "Project",
-      "image": "assets/images/sarmaster.png",
+      "image": "assets/images/optimized/sarmaster.jpg",
       "imageAlt": "SAT Master project illustration",
       "demoUrl": "",
       "githubUrl": "",
@@ -270,7 +240,7 @@
       title: "MBAcraftmart – Shopify E-commerce Store",
       category: "Shopify Store · Client Project",
       badge: "Client Project",
-      image: "assets/images/project-mbacraftmart.png",
+      image: "assets/images/optimized/project-mbacraftmart.jpg",
       imageAlt: "MBAcraftmart Shopify store storefront and mobile layout mockup",
       demoUrl: "https://mbacraftmart.myshopify.com/",
       githubUrl: "",
@@ -322,7 +292,7 @@
       title: "UrbanWear — Apparel Storefront",
       category: "Fashion E-commerce · Concept Build",
       badge: "Concept Build",
-      image: "assets/images/project-fashion.jpg",
+      image: "assets/images/optimized/project-fashion.jpg",
       imageAlt: "UrbanWear fashion e-commerce storefront preview",
       demoUrl: "https://zulqarnainawan441.github.io/Urban-wear/UrbanWear/",
       githubUrl: "https://github.com/zulqarnainawan441/Urban-wear",
@@ -348,7 +318,7 @@
       title: "GlowSkin — Beauty & Skincare Storefront",
       category: "Cosmetics E-commerce · Concept Build",
       badge: "Concept Build",
-      image: "assets/images/project-cosmetics.jpg",
+      image: "assets/images/optimized/project-cosmetics.jpg",
       imageAlt: "GlowSkin cosmetics e-commerce demo storefront preview",
       demoUrl: "",
       githubUrl: "",
@@ -373,7 +343,7 @@
       title: "TechZone — Electronics & Hardware Catalog",
       category: "Electronics Catalog · Concept Build",
       badge: "Concept Build",
-      image: "assets/images/project-electronics.jpg",
+      image: "assets/images/optimized/project-electronics.jpg",
       imageAlt: "TechZone electronics catalog demo preview",
       demoUrl: "",
       githubUrl: "",
@@ -398,7 +368,7 @@
       title: "Shopify Custom Theme Architecture",
       category: "Shopify Development · Theme Build",
       badge: "Theme Build",
-      image: "assets/images/project-shopify.jpg",
+      image: "assets/images/optimized/project-shopify.jpg",
       imageAlt: "Shopify custom theme architecture and product page preview",
       demoUrl: "",
       githubUrl: "",

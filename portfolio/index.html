@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Zulqarnain Awan — Software Developer specializing in modern web experiences, Android applications, and customized e-commerce solutions. BSIT from University of Sargodha.">
   <meta name="author" content="Zulqarnain Awan">
-  <meta name="theme-color" content="#FAF7F2">
+  <meta name="theme-color" content="#101214">
   <meta name="google-site-verification" content="XUA5NcuM6rF24FPJO2WLnZsgpBIxdmytmqfoTEpi94w" />
 
   <!-- Open Graph / Social Meta -->
   <meta property="og:title" content="Zulqarnain Awan — Software Developer">
   <meta property="og:description" content="Building modern web experiences, Android applications, and customized e-commerce solutions.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://zulqarnainawan441.github.io/portfolio/">
+  <meta property="og:url" content="https://zulqarnain-portfolio-235.netlify.app/">
   <meta property="og:image" content="assets/images/profile.jpg">
 
   <title>Zulqarnain Awan — Software Developer | Web, Android &amp; E-commerce</title>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=2">
 
   <!-- Preconnect & Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,131 +30,63 @@
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/studio.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/cinematic.css">
+  <link rel="stylesheet" href="css/scroll-effects.css">
+  <noscript><style>
+    @media (max-width:700px) {
+      .studio-header__inner { flex-wrap:wrap !important; }
+      .studio-menu-toggle { display:none !important; }
+      .studio-nav { display:flex !important; position:static !important; width:100% !important; flex-direction:row !important; box-shadow:none !important; }
+    }
+  </style></noscript>
 </head>
-<body>
+<body id="top">
   <!-- Skip to Content for Keyboard Accessibility -->
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- Header / Navigation -->
-  <header class="site-header" id="top">
-    <div class="navbar__backdrop" data-menu-backdrop hidden></div>
-    <nav class="navbar" aria-label="Primary Navigation">
-      <div class="container navbar__inner">
-        <a class="navbar__brand" href="#top" aria-label="Zulqarnain Awan Home">
-          <span class="navbar__brand-indicator" aria-hidden="true"></span>
-          <span class="navbar__brand-text">Zulqarnain Awan</span>
-        </a>
-
-        <button
-          class="navbar__toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-menu"
-          aria-label="Open navigation menu"
-        >
-          <span class="navbar__toggle-bar" aria-hidden="true"></span>
-          <span class="navbar__toggle-bar" aria-hidden="true"></span>
-          <span class="navbar__toggle-bar" aria-hidden="true"></span>
-        </button>
-
-        <ul class="navbar__menu" id="primary-menu">
-          <li><a href="#work">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="assets/docs/resume.html" target="_blank" rel="noopener noreferrer" class="navbar__resume-link"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Resume</a></li>
-          <li><a class="btn btn--primary navbar__cta" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
+  <header class="studio-header">
+    <div class="studio-header__inner">
+      <a class="studio-brand" href="#top" aria-label="Zulqarnain Awan, home"><span class="studio-brand__mark" aria-hidden="true"><img src="assets/icons/favicon.svg?v=2" alt="" width="42" height="42"></span><span>Zulqarnain Awan</span></a>
+      <nav class="profile-nav studio-nav" id="studio-nav" aria-label="Portfolio sections">
+        <a href="#home">Home</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#education">Education</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="studio-menu-toggle" type="button" aria-expanded="false" aria-controls="studio-nav" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+      <a class="studio-cv" href="assets/docs/resume.html" target="_blank" rel="noopener noreferrer">View CV &#8599;</a>
+    </div>
   </header>
-
-  <main id="main">
-    <!-- Hero Section (Phase 3: Clear Software Developer positioning, no name repetition, strong hierarchy) -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__inner">
-        <div class="hero__content">
-          <div class="hero__status">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span class="hero__eyebrow">Available for Developer Opportunities &amp; Projects</span>
-          </div>
-
-          <h1 id="hero-title" class="hero__title">Software Developer</h1>
-
-          <p class="hero__subtitle">
-            Building modern web experiences, Android applications, and customized e-commerce solutions.
-          </p>
-
-          <!-- Core Specialism Badges -->
-          <div class="hero__specialisms" aria-label="Core Specializations">
-            <span class="specialism-badge">
-              <i class="fa-solid fa-code" aria-hidden="true"></i>
-              <span>Web Development</span>
-            </span>
-            <span class="specialism-badge">
-              <i class="fa-brands fa-android" aria-hidden="true"></i>
-              <span>Android Development</span>
-            </span>
-            <span class="specialism-badge">
-              <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-              <span>E-commerce Solutions</span>
-            </span>
-          </div>
-
-          <!-- Hero CTAs -->
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#work">
-              <span>View Projects</span>
-              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
-            </a>
-            <a class="btn btn--outline" href="#contact">
-              <span>Get in Touch</span>
-              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-            </a>
-            <a class="btn btn--secondary" href="assets/docs/resume.html" target="_blank" rel="noopener noreferrer">
-              <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
-              <span>View CV / Resume</span>
-            </a>
-          </div>
+  <main id="main" class="portfolio-content">
+    <section class="studio-hero" id="home" aria-labelledby="hero-title">
+      <div class="studio-hero__copy">
+        <p class="studio-kicker"><span></span> Developer portfolio</p>
+        <h1 id="hero-title">Zulqarnain<br>Awan<span>.</span></h1>
+        <p class="studio-role">App &amp; Full-Stack Web Developer</p>
+        <p class="studio-intro">I build responsive websites, Android apps, and Shopify storefronts with a focus on clear interfaces and practical solutions.</p>
+        <div class="studio-actions">
+          <a class="studio-primary" href="#work">Explore my work &#8599;</a>
+          <a class="studio-secondary" href="#contact">Get in touch &#8594;</a>
         </div>
-
-        <!-- Hero Profile Card (Aligned properly with 1:1 ratio, preventing awkward cropping) -->
-        <aside class="hero__visual" aria-label="Developer Profile Card">
-          <div class="dev-card">
-            <div class="dev-card__media">
-              <img
-                src="assets/images/profile.jpg"
-                alt="Zulqarnain Awan — Software Developer"
-                width="480"
-                height="480"
-                fetchpriority="high"
-              >
-            </div>
-            <div class="dev-card__body">
-              <div class="dev-card__badge-row">
-                <span class="dev-badge"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> BSIT · Univ. of Sargodha</span>
-              </div>
-              <p class="dev-card__tagline">Engineering performant web &amp; mobile solutions</p>
-              <ul class="dev-card__tags" aria-label="Key Technologies">
-                <li><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</li>
-                <li><i class="fa-brands fa-android" aria-hidden="true"></i> Android Studio</li>
-                <li><i class="fa-brands fa-shopify" aria-hidden="true"></i> Shopify &amp; Liquid</li>
-                <li><i class="fa-solid fa-database" aria-hidden="true"></i> SQL</li>
-              </ul>
-            </div>
-          </div>
-        </aside>
+        <div class="studio-socials">
+          <a href="https://github.com/zulqarnainawan441" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a href="https://www.linkedin.com/in/zulqarnain-awan-50b24b38a/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        </div>
+      </div>
+      <div class="studio-hero__visual">
+        <img class="studio-portrait" src="assets/images/optimized/profile-cinematic.png" alt="Cinematic portrait of Zulqarnain Awan" width="1254" height="1254" fetchpriority="high">
       </div>
     </section>
-
+    <div class="studio-stack" aria-label="Core technologies">
+      <span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Android</span><span>Shopify</span><span>SQL</span>
+    </div>
     <!-- Projects Section (Phase 4: Real development work, consistent responsive cards) -->
     <section class="section section--work" id="work" aria-labelledby="work-heading">
       <div class="container container--wide">
         <header class="section__header section__header--split">
           <div>
             <p class="section__eyebrow">Featured Work</p>
-            <h2 id="work-heading">Selected Projects &amp; Real-World Development</h2>
+            <h2 id="work-heading">Featured Solutions &amp; Projects</h2>
           </div>
           <p class="section__intro">
             A portfolio of client storefront work, academic software systems, and modern web applications developed with clean code, mobile-first responsiveness, and intuitive user experiences.
@@ -167,7 +99,7 @@
             <div class="project-card__media">
               <span class="project-card__badge project-card__badge--client" aria-label="Client project">Client Project</span>
               <img
-                src="assets/images/project-mbacraftmart.png"
+                src="assets/images/optimized/project-mbacraftmart.jpg"
                 alt="MBAcraftmart Shopify store storefront and mobile layout mockup"
                 width="1536"
                 height="1024"
@@ -258,7 +190,7 @@
             <div class="project-card__media">
               <span class="project-card__badge" aria-label="Concept project">Concept Build</span>
               <img
-                src="assets/images/project-fashion.jpg"
+                src="assets/images/optimized/project-fashion.jpg"
                 alt="UrbanWear — modern fashion storefront with mobile-first product grid"
                 width="720"
                 height="480"
@@ -303,7 +235,7 @@
             <div class="project-card__media">
               <span class="project-card__badge" aria-label="Concept project">Concept Build</span>
               <img
-                src="assets/images/project-cosmetics.jpg"
+                src="assets/images/optimized/project-cosmetics.jpg"
                 alt="GlowSkin — cosmetics store concept with product storytelling layout"
                 width="720"
                 height="480"
@@ -339,7 +271,7 @@
             <div class="project-card__media">
               <span class="project-card__badge" aria-label="Concept project">Concept Build</span>
               <img
-                src="assets/images/project-electronics.jpg"
+                src="assets/images/optimized/project-electronics.jpg"
                 alt="TechZone — electronics catalog concept with comparison-friendly product cards"
                 width="720"
                 height="480"
@@ -375,7 +307,7 @@
             <div class="project-card__media">
               <span class="project-card__badge" aria-label="Theme Customization project">Theme Build</span>
               <img
-                src="assets/images/project-shopify.jpg"
+                src="assets/images/optimized/project-shopify.jpg"
                 alt="Shopify theme concept — custom product page architecture and Liquid blocks"
                 width="720"
                 height="480"
@@ -409,7 +341,7 @@
           <article class="project-card" data-project="nearlink">
             <div class="project-card__media">
               <span class="project-card__badge">Project</span>
-              <img src="assets/images/nearlink.png" alt="NearLink project illustration" width="720" height="480" loading="lazy" decoding="async">
+              <img src="assets/images/optimized/nearlink.jpg" alt="NearLink project illustration" width="720" height="480" loading="lazy" decoding="async">
             </div>
             <div class="project-card__body">
               <div class="project-card__meta-top"><span class="project-card__type">Offline Social Networking App</span></div>
@@ -426,7 +358,7 @@
           <article class="project-card" data-project="sat-master">
             <div class="project-card__media">
               <span class="project-card__badge">Project</span>
-              <img src="assets/images/sarmaster.png" alt="SAT Master project illustration" width="720" height="480" loading="lazy" decoding="async">
+              <img src="assets/images/optimized/sarmaster.jpg" alt="SAT Master project illustration" width="720" height="480" loading="lazy" decoding="async">
             </div>
             <div class="project-card__body">
               <div class="project-card__meta-top"><span class="project-card__type">SAT Preparation App</span></div>
@@ -672,6 +604,7 @@
         <div class="about-education-layout">
           <!-- Left: About Me -->
           <div class="about-block">
+            <div class="about-portrait"><img src="assets/images/optimized/profile-cinematic.png" alt="" loading="lazy" width="1254" height="1254"></div>
             <header class="section__header">
               <p class="section__eyebrow">About Me</p>
               <h2 id="about-heading">Engineering digital products that work smoothly</h2>
@@ -744,7 +677,7 @@
               </div>
 
               <div class="education-card__footer">
-                <a class="btn btn--secondary btn--sm" href="assets/docs/resume.html" target="_blank" rel="noopener noreferrer">
+                <a class='btn btn--secondary btn--sm' href='assets/docs/resume.html' rel='noopener noreferrer' target='_blank'>
                   <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
                   <span>View Complete Academic Resume</span>
                 </a>
@@ -872,9 +805,9 @@
                 <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
                 <span>Message on WhatsApp</span>
               </a>
-              <a class="btn btn--secondary" href="assets/docs/resume.html" target="_blank" rel="noopener noreferrer">
+              <a class='btn btn--secondary' href='assets/docs/resume.html' rel='noopener noreferrer' target='_blank'>
                 <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
-                <span>Download CV / Resume</span>
+                <span>View CV / Resume</span>
               </a>
             </div>
           </div>
@@ -992,5 +925,11 @@
 
   <!-- Interactivity Script -->
   <script src="js/script.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/mobile-menu.js" defer></script>
+  <script src="js/motion.js" defer></script>
+  <script src="js/scroll-reveal.js" defer></script>
+  <script src="js/smooth-scroll.js" defer></script>
+  <script src="js/scroll-parallax.js" defer></script>
 </body>
 </html>
